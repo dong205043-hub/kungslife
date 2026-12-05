@@ -49,13 +49,13 @@
     </div>
     <p class="filter-count" id="filterCount" aria-live="polite">전체 7개 글</p>
     <div class="cards" id="tipList">
-      <a class="card" href="/tips/mattress-humidity-check/" data-cats="침구 관리 겨울 생활">
+      <a class="card" href="/tips/mattress-humidity-check/" data-cats="침구 관리|겨울 생활">
   <span class="card-cat">침구 관리</span>
   <h3>바닥 매트 아래가 눅눅할 때 먼저 볼 3곳</h3>
   <p>바닥 접촉면, 접히는 이음부, 커버와 지퍼 속까지. 눅눅함이 생기는 지점과 확인·건조 순서를 정리했습니다.</p>
   <span class="card-meta">2026.12.06</span>
 </a>
-<a class="card" href="/tips/winter-heating-cost/" data-cats="살림 절약 겨울 생활">
+<a class="card" href="/tips/winter-heating-cost/" data-cats="살림 절약|겨울 생활">
   <span class="card-cat">살림 절약</span>
   <h3>겨울 난방비 줄이는 7가지 — 온도보다 순서가 중요합니다</h3>
   <p>창문 단열부터 보일러 설정까지, 같은 온도로 덜 쓰는 겨울 난방 순서를 정리했습니다.</p>
@@ -79,7 +79,7 @@
   <p>냉장고 칸별 원칙과 2주에 한 번 비우는 루틴으로 식재료를 버리지 않는 방법입니다.</p>
   <span class="card-meta">2026.11.30</span>
 </a>
-<a class="card" href="/tips/winter-laundry-dry/" data-cats="살림 절약 겨울 생활">
+<a class="card" href="/tips/winter-laundry-dry/" data-cats="살림 절약|겨울 생활">
   <span class="card-cat">살림 절약</span>
   <h3>겨울 실내 빨래, 하루 만에 마르게 하는 법</h3>
   <p>탈수부터 바람 방향까지, 겨울철 실내 건조를 빠르게 끝내는 실전 요령입니다.</p>
@@ -130,7 +130,7 @@
   function apply(cat) {
     var shown = 0;
     cards.forEach(function (card) {
-      var cardCats = (card.getAttribute('data-cats') || '').split(/\s+/);
+      var cardCats = (card.getAttribute('data-cats') || '').split('|');
       var show = (cat === '전체' || cardCats.indexOf(cat) > -1);
       card.hidden = !show;
       if (show) shown++;

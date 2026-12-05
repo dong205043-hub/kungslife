@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>살림정보 | 꿍스의 라이프</title>
-<meta name="description" content="정리·수납, 청소, 절약, 침구 관리 등 살림에 바로 적용할 수 있는 생활 정보 글 모음입니다.">
+<meta name="description" content="정리·수납, 청소, 절약, 침구 관리 등 살림에 바로 적용할 수 있는 생활 정보 글 모음입니다. 주제별로 골라 볼 수 있습니다.">
 <link rel="canonical" href="https://kungslife.com/tips/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="꿍스의 라이프">
 <meta property="og:title" content="살림정보 | 꿍스의 라이프">
-<meta property="og:description" content="정리·수납, 청소, 절약, 침구 관리 등 살림에 바로 적용할 수 있는 생활 정보 글 모음입니다.">
+<meta property="og:description" content="정리·수납, 청소, 절약, 침구 관리 등 살림에 바로 적용할 수 있는 생활 정보 글 모음입니다. 주제별로 골라 볼 수 있습니다.">
 <meta property="og:url" content="https://kungslife.com/tips/">
 <meta name="theme-color" content="#fbfaf7">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -32,50 +32,67 @@
 <section class="page-head">
   <div class="wrap">
     <p class="eyebrow">살림정보</p>
-    <h1>살림정보 전체 글</h1>
-    <p class="page-desc">정리·수납, 청소, 절약, 침구와 가전 관리까지. 시기와 상황별로 바로 적용할 수 있는 글을 모았습니다.</p>
+    <h1 id="listTitle">살림정보 전체 글</h1>
+    <p class="page-desc">정리·수납, 청소, 절약, 침구와 가전 관리까지. 시기와 상황별로 바로 적용할 수 있는 글을 모았습니다. 아래 주제를 눌러 원하는 글만 골라 보세요.</p>
   </div>
 </section>
 <section class="section">
   <div class="wrap">
-    <div class="cards">
-      <a class="card" href="/tips/winter-heating-cost/">
+    <div class="filter" role="group" aria-label="주제별 필터">
+      <a class="chip is-active" href="/tips/" data-filter="전체">전체</a>
+      <a class="chip" href="/tips/?cat=침구%20관리" data-filter="침구 관리">침구 관리</a>
+      <a class="chip" href="/tips/?cat=주방%20살림" data-filter="주방 살림">주방 살림</a>
+      <a class="chip" href="/tips/?cat=정리%20수납" data-filter="정리 수납">정리 수납</a>
+      <a class="chip" href="/tips/?cat=살림%20절약" data-filter="살림 절약">살림 절약</a>
+      <a class="chip" href="/tips/?cat=겨울%20생활" data-filter="겨울 생활">겨울 생활</a>
+      <a class="chip" href="/tips/?cat=생활%20정보" data-filter="생활 정보">생활 정보</a>
+    </div>
+    <p class="filter-count" id="filterCount" aria-live="polite">전체 7개 글</p>
+    <div class="cards" id="tipList">
+      <a class="card" href="/tips/mattress-humidity-check/" data-cats="침구 관리 겨울 생활">
+  <span class="card-cat">침구 관리</span>
+  <h3>바닥 매트 아래가 눅눅할 때 먼저 볼 3곳</h3>
+  <p>바닥 접촉면, 접히는 이음부, 커버와 지퍼 속까지. 눅눅함이 생기는 지점과 확인·건조 순서를 정리했습니다.</p>
+  <span class="card-meta">2026.12.06</span>
+</a>
+<a class="card" href="/tips/winter-heating-cost/" data-cats="살림 절약 겨울 생활">
   <span class="card-cat">살림 절약</span>
   <h3>겨울 난방비 줄이는 7가지 — 온도보다 순서가 중요합니다</h3>
   <p>창문 단열부터 보일러 설정까지, 같은 온도로 덜 쓰는 겨울 난방 순서를 정리했습니다.</p>
   <span class="card-meta">2026.12.06</span>
 </a>
-<a class="card" href="/tips/folding-mattress-care/">
+<a class="card" href="/tips/folding-mattress-care/" data-cats="침구 관리">
   <span class="card-cat">침구 관리</span>
   <h3>3단 접이식 매트리스 오래 쓰는 관리법</h3>
   <p>접는 방향, 세탁 주기, 습기 관리까지 접이식 매트리스를 오래 쓰는 방법을 정리했습니다.</p>
   <span class="card-meta">2026.12.04</span>
 </a>
-<a class="card" href="/tips/small-space-storage/">
+<a class="card" href="/tips/small-space-storage/" data-cats="정리 수납">
   <span class="card-cat">정리 수납</span>
   <h3>좁은 집 수납, 버리기부터 시작하는 순서</h3>
   <p>수납용품을 사기 전에 할 일. 좁은 집에서 공간을 늘리는 현실적인 순서를 정리했습니다.</p>
   <span class="card-meta">2026.12.02</span>
 </a>
-<a class="card" href="/tips/fridge-organizing/">
+<a class="card" href="/tips/fridge-organizing/" data-cats="주방 살림">
   <span class="card-cat">주방 살림</span>
   <h3>냉장고 정리로 장보기 지출 줄이는 방법</h3>
   <p>냉장고 칸별 원칙과 2주에 한 번 비우는 루틴으로 식재료를 버리지 않는 방법입니다.</p>
   <span class="card-meta">2026.11.30</span>
 </a>
-<a class="card" href="/tips/winter-laundry-dry/">
+<a class="card" href="/tips/winter-laundry-dry/" data-cats="살림 절약 겨울 생활">
   <span class="card-cat">살림 절약</span>
   <h3>겨울 실내 빨래, 하루 만에 마르게 하는 법</h3>
   <p>탈수부터 바람 방향까지, 겨울철 실내 건조를 빠르게 끝내는 실전 요령입니다.</p>
   <span class="card-meta">2026.11.27</span>
 </a>
-<a class="card" href="/tips/moving-checklist/">
+<a class="card" href="/tips/moving-checklist/" data-cats="생활 정보">
   <span class="card-cat">생활 정보</span>
   <h3>이사 전후 체크리스트 — 놓치기 쉬운 것만 모았습니다</h3>
   <p>이사 4주 전부터 이사 후 2주까지, 실제로 자주 빠뜨리는 행정·살림 항목을 정리했습니다.</p>
   <span class="card-meta">2026.11.24</span>
 </a>
     </div>
+    <p class="filter-empty" id="filterEmpty" hidden>이 주제의 글이 아직 없습니다. <a href="/tips/">전체 글 보기</a></p>
   </div>
 </section>
 </main>
@@ -92,5 +109,59 @@
     </div>
   </div>
 </footer>
+<script>
+(function () {
+  var list = document.getElementById('tipList');
+  if (!list) return;
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var countEl = document.getElementById('filterCount');
+  var emptyEl = document.getElementById('filterEmpty');
+  var titleEl = document.getElementById('listTitle');
+  var baseTitle = document.title;
+  var cats = chips.map(function (c) { return c.getAttribute('data-filter'); });
+
+  function currentCat() {
+    var p = new URLSearchParams(window.location.search);
+    var c = p.get('cat');
+    return (c && cats.indexOf(c) > -1) ? c : '전체';
+  }
+
+  function apply(cat) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var cardCats = (card.getAttribute('data-cats') || '').split(/\s+/);
+      var show = (cat === '전체' || cardCats.indexOf(cat) > -1);
+      card.hidden = !show;
+      if (show) shown++;
+    });
+    chips.forEach(function (chip) {
+      var active = chip.getAttribute('data-filter') === cat;
+      chip.classList.toggle('is-active', active);
+      if (active) { chip.setAttribute('aria-current', 'true'); } else { chip.removeAttribute('aria-current'); }
+    });
+    if (countEl) { countEl.textContent = (cat === '전체' ? '전체' : cat) + ' ' + shown + '개 글'; }
+    if (titleEl) { titleEl.textContent = (cat === '전체') ? '살림정보 전체 글' : cat + ' 글'; }
+    if (emptyEl) { emptyEl.hidden = shown !== 0; }
+    document.title = (cat === '전체') ? baseTitle : (cat + ' | 살림정보 | 꿍스의 라이프');
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      var cat = chip.getAttribute('data-filter');
+      var url = (cat === '전체') ? '/tips/' : '/tips/?cat=' + encodeURIComponent(cat);
+      window.history.pushState({ cat: cat }, '', url);
+      apply(cat);
+      var head = document.querySelector('.page-head');
+      if (head) { window.scrollTo({ top: head.offsetTop, behavior: 'smooth' }); }
+    });
+  });
+
+  window.addEventListener('popstate', function () { apply(currentCat()); });
+  apply(currentCat());
+})();
+</script>
 </body>
 </html>

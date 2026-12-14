@@ -48,10 +48,58 @@
       <image:title>보온재를 채운 수도계량기함</image:title>
     </image:image>
   </url>
-  <url><loc>https://kungslife.com/tips/winter-heating-cost/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kungslife.com/tips/folding-mattress-care/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kungslife.com/tips/small-space-storage/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kungslife.com/tips/fridge-organizing/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kungslife.com/tips/winter-laundry-dry/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kungslife.com/tips/moving-checklist/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url>
+    <loc>https://kungslife.com/tips/winter-heating-cost/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kungslife.com/images/winter-heating-cost-01.jpg</image:loc>
+      <image:title>창틀에 틈막이를 붙여 열이 새는 곳을 막는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kungslife.com/tips/folding-mattress-care/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kungslife.com/images/folding-mattress-care-01.jpg</image:loc>
+      <image:title>3단 접이식 매트리스를 벽에 세워 통풍시키는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kungslife.com/tips/small-space-storage/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kungslife.com/images/small-space-storage-01.jpg</image:loc>
+      <image:title>좁은 방에서 세로 공간을 살려 정리한 수납장</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kungslife.com/tips/fridge-organizing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kungslife.com/images/fridge-organizing-01.jpg</image:loc>
+      <image:title>칸별로 밀폐용기에 나눠 담아 정리한 냉장고 안</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kungslife.com/tips/winter-laundry-dry/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kungslife.com/images/winter-laundry-dry-01.jpg</image:loc>
+      <image:title>겨울 실내에서 빨래를 간격을 두고 널어 말리는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kungslife.com/tips/moving-checklist/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kungslife.com/images/moving-checklist-01.jpg</image:loc>
+      <image:title>이사한 집 거실에 쌓아 둔 이사 상자</image:title>
+    </image:image>
+  </url>
 </urlset>

@@ -112,6 +112,11 @@ p{margin:0 0 1.05em}
 .article-body th,.article-body td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
 .article-body thead th{background:var(--tint);font-size:14px;letter-spacing:.02em}
 .article-body tbody tr:nth-child(even){background:#fcfbf8}
+.source-box{margin-top:36px;padding:20px 22px;background:var(--tint);border:1px solid var(--line);border-radius:12px}
+.source-box h2{margin:0 0 12px;padding:0;border:0;font-size:18px}
+.source-box ul{margin:0;padding-left:1.1em}
+.source-box li{margin-bottom:8px;font-size:15.5px;line-height:1.6}
+.source-box a{word-break:break-all}
 .article-foot{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 0}
 .article-foot p{font-size:14px;color:var(--muted)}
 
